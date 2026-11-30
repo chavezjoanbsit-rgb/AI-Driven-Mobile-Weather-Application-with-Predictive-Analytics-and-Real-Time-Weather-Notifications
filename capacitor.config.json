@@ -1,0 +1,6 @@
+{
+  "appId": "ph.munora.app",
+  "appName": "Munora PH",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false }
+}
